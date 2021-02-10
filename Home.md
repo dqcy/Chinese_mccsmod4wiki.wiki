@@ -1,4 +1,4 @@
-Welcome to the customstuff4 wiki!
+欢迎来到customstuff4官方wiki!
 
 New to Custom Stuff 4? Follow these introduction tutorials:
 * [[Getting Started]]
@@ -36,7 +36,7 @@ Overview:
    
 ***
 
-An example mod can be found here: https://github.com/cubex2/customstuff4/tree/master/examplemod
+你可以在这找到一个示意mod: https://github.com/cubex2/customstuff4/tree/master/examplemod
 
 ***
 
